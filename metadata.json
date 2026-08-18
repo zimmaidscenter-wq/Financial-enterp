@@ -1,0 +1,6 @@
+{
+  "name": "ZimEnterprise Financials",
+  "description": "Enterprise Accounting, Tax, Audit, Payroll, Compliance & Financial Reporting Platform for Zimbabwe with configurable regulatory engine, multi-currency TB, automated tax reconciliations, audit workpapers, and AI financial advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
